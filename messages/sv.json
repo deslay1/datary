@@ -1,0 +1,32 @@
+{
+  "consulting": {
+    "title": "Datakonsult",
+    "description": "Med mångårig erfarenhet erbjuder vi:",
+    "services": [
+      "Dataanalys och beslutsstöd",
+      "Automatisering av processer",
+      "Datamodellering",
+      "Data engineering och robust infrastruktur",
+      "Praktisk och värdeskapande användning av AI"
+    ],
+    "cta": "Kontakta mig"
+  },
+  "platform": {
+    "title": "Öppen Dataplattform",
+    "subtitle": "Utforska Data",
+    "description": "En plattform för att utforska och analysera offentliga dataset. Byggd för forskare, journalister och alla som är nyfikna på öppen data.",
+    "cta": "Utforska data"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "email": "E-post",
+    "linkedin": "LinkedIn",
+    "role": "Datakonsult"
+  },
+  "footer": {
+    "rights": "Alla rättigheter förbehållna."
+  },
+  "language": {
+    "switch": "English"
+  }
+}

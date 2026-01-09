@@ -1,0 +1,32 @@
+{
+  "consulting": {
+    "title": "Data Consulting",
+    "description": "With years of experience, we offer:",
+    "services": [
+      "Data analysis and decision support",
+      "Process automation",
+      "Data modeling",
+      "Data engineering and robust infrastructure",
+      "Practical and value-creating use of AI"
+    ],
+    "cta": "Get in touch"
+  },
+  "platform": {
+    "title": "Open Data Platform",
+    "subtitle": "Utforska Data",
+    "description": "A platform for exploring and analyzing public datasets. Built for researchers, journalists, and anyone curious about open data.",
+    "cta": "Explore data"
+  },
+  "contact": {
+    "title": "Contact",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "role": "Data Consultant"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "language": {
+    "switch": "Svenska"
+  }
+}

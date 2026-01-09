@@ -24,7 +24,7 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   title: "Datary | Data & AI Consulting",
   description:
-    "Expert data engineering and AI consulting services. Transform your data into actionable insights with Datary.",
+    "Datary erbjuder datakonsulttjänster och driver Utforska Data, en öppen dataplattform. Vi hjälper företag med dataanalys, automatisering, datamodellering och AI.",
 };
 
 type Props = {

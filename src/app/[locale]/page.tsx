@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { ArrowRight, Linkedin } from "lucide-react";
+import RoughDivider from "@/components/RoughDivider";
 
 export default function Home() {
   const t = useTranslations();
@@ -13,7 +14,7 @@ export default function Home() {
     <div className="relative min-h-screen">
       {/* Header */}
       <header className="fixed left-0 right-0 top-0 z-50 flex items-center justify-between px-8 py-6 lg:px-12">
-        <p className="text-sm font-medium tracking-wide text-white lg:text-white">
+        <p className="text-lg font-semibold tracking-wide text-white lg:text-xl">
           Datary
         </p>
         <div className="flex gap-3 rounded-full bg-[#2d2318] px-4 py-2">
@@ -76,24 +77,12 @@ export default function Home() {
           </div>
         </div>
 
-        {/* S-Curve Divider */}
-        <div className="pointer-events-none absolute left-1/2 top-0 z-20 hidden h-full w-64 -translate-x-1/2 lg:block">
-          <svg
-            className="h-full w-full"
-            viewBox="0 0 100 100"
-            preserveAspectRatio="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
-              d="M 70 0 Q 30 25, 50 50 Q 70 75, 30 100 L 100 100 L 100 0 Z"
-              fill="#f8f7f4"
-            />
-          </svg>
-        </div>
+        {/* Hand-drawn Rough Divider */}
+        <RoughDivider />
 
         {/* Right Panel - Platform */}
-        <div className="relative flex min-h-[50vh] flex-1 flex-col justify-center bg-[#f8f7f4] px-6 py-16 sm:px-8 lg:px-16 lg:py-24 xl:px-24">
-          <div className="relative z-10 mr-auto max-w-md lg:ml-8">
+        <div className="relative flex min-h-[50vh] flex-1 flex-col justify-center bg-[#f8f7f4] px-6 py-16 sm:px-8 lg:py-24 lg:pl-24 lg:pr-16 xl:pl-32 xl:pr-24">
+          <div className="relative z-10 mr-auto max-w-md">
             <p className="mb-2 text-xs font-medium uppercase tracking-[0.2em] text-foreground/50">
               {t("platform.title")}
             </p>
@@ -126,22 +115,21 @@ export default function Home() {
             height={120}
             className="rounded-full object-cover ring-4 ring-white/20"
           />
-          <div className="flex flex-1 flex-col items-center gap-6 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
+          <div className="flex flex-1 flex-col items-center gap-4 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
             <div className="text-center lg:text-left">
-              <p className="mb-1 text-2xl font-medium text-white lg:text-3xl">
+              <p className="mb-2 text-2xl font-medium text-white lg:text-3xl">
                 Osama Eldawebi
               </p>
-              <p className="text-sm text-white/50">{t("contact.role")}</p>
+              <a
+                href="https://linkedin.com/in/osama-eldawebi"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-base text-white/70 transition-colors hover:text-white"
+              >
+                <Linkedin className="h-5 w-5" />
+                LinkedIn
+              </a>
             </div>
-            <a
-              href="https://linkedin.com/in/osama-eldawebi"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 rounded-full bg-white/10 px-6 py-3 text-base font-medium text-white transition-all hover:bg-white/20"
-            >
-              <Linkedin className="h-5 w-5" />
-              LinkedIn
-            </a>
           </div>
         </div>
       </footer>
